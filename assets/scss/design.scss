@@ -1,0 +1,98 @@
+$cor-fundo: #080808;
+$cor-menu: #1d1d1d;
+$cor-texto: #ffffff;
+$cor-secundaria: #999999;
+$cor-destaque: #36a900;
+$cor-borda: #333333;
+
+body {
+    background-color: $cor-fundo;
+    color: $cor-texto;
+    font-family: 'Inter', sans-serif;
+}
+
+.menu {
+    background-color: $cor-menu;
+}
+
+.menu a {
+    color: $cor-secundaria;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: $cor-texto;
+}
+
+.menu-mobile {
+    color: $cor-secundaria;
+    font-size: 12px;
+}
+
+.texto h1 {
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.texto h2 {
+    color: $cor-secundaria;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.texto p {
+    color: $cor-secundaria;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+}
+
+.botao {
+    background-color: $cor-destaque;
+    color: $cor-texto;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 2px;
+}
+
+.botao:hover {
+    opacity: 0.85;
+}
+
+.foto img {
+    border: 1px solid #263c35;
+}
+
+.titulo-secao {
+    color: $cor-secundaria;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+}
+
+.card {
+    border: 1px solid $cor-borda;
+    border-radius: 5px;
+    color: $cor-texto;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.card:hover {
+    border-color: $cor-destaque;
+}
+
+.sobre h2 {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.sobre p {
+    color: $cor-secundaria;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+}
